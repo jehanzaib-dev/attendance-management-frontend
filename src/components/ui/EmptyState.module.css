@@ -1,0 +1,16 @@
+.wrap {
+  text-align: center;
+  padding: var(--space-10) var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-1);
+}

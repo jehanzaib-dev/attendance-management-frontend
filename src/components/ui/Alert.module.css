@@ -1,0 +1,27 @@
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-sm);
+  border: 1px solid transparent;
+}
+
+.error {
+  background: var(--color-danger-100);
+  color: var(--color-danger-600);
+  border-color: #f4c6c6;
+}
+
+.success {
+  background: var(--color-success-100);
+  color: var(--color-success-600);
+  border-color: #c3e9d0;
+}
+
+.info {
+  background: var(--color-info-100);
+  color: var(--color-info-600);
+  border-color: #cfe0fc;
+}

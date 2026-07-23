@@ -1,0 +1,16 @@
+.avatar {
+  width: var(--size, 40px);
+  height: var(--size, 40px);
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--color-primary-600);
+  color: var(--color-text-on-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  border: 2px solid var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}

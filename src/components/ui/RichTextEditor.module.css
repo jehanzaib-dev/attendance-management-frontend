@@ -1,0 +1,18 @@
+.wrap :global(.ck.ck-editor__main > .ck-editor__editable) {
+  min-height: 160px;
+  border-color: var(--color-border-strong) !important;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm) !important;
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+}
+
+.wrap :global(.ck.ck-toolbar) {
+  border-color: var(--color-border-strong) !important;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0 !important;
+  background: var(--color-surface-muted) !important;
+}
+
+.wrap :global(.ck.ck-editor__editable.ck-focused) {
+  border-color: var(--color-primary-500) !important;
+  box-shadow: 0 0 0 3px var(--color-primary-100) !important;
+}
