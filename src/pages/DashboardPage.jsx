@@ -79,6 +79,7 @@ export function DashboardPage() {
       <StatsRow
         stats={[
           { label: 'Approved leaves', value: summary?.approved_leaves ?? '—' },
+          { label: 'Leave days availed', value: summary?.leave_days_availed ?? '—' },
           { label: 'Pending leaves', value: summary?.pending_leaves ?? '—' },
           { label: 'Rejected leaves', value: summary?.rejected_leaves ?? '—' },
         ]}
